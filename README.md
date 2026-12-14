@@ -1,4 +1,4 @@
-# 👋 Hola, soy Josué
+# 👋 Hola, soy Josue
 
 <div align="center">
   <a href="https://www.linkedin.com/in/josue-sanchez-nima/">
@@ -38,11 +38,19 @@
 ## 📊 Estadísticas de GitHub
 
 <p align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=josuesn1402&show_icons=true&theme=dracula&hide_border=true&rank_icon=github&include_all_commits=true" alt="Estadísticas de GitHub" />
+  <a href="https://github.com/minkxx/github-stats-extended">
+    <img
+      height="180"
+      src="https://github-stats-extended.vercel.app/api?username=josuesn1402&show_icons=true&theme=dracula&hide_border=true&rank_icon=github&include_all_commits=true"
+      alt="Estadísticas de GitHub"
+    />
   </a>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=josuesn1402&langs_count=8&layout=compact&theme=dracula&hide_border=true" alt="Lenguajes más utilizados" />
+  <a href="https://github.com/minkxx/github-stats-extended">
+    <img
+      height="180"
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=josuesn1402&langs_count=8&layout=compact&theme=dracula&hide_border=true"
+      alt="Lenguajes más utilizados"
+    />
   </a>
 </p>
 
@@ -71,5 +79,5 @@
 </p>
 
 <p align="center">
-  Estadísticas generadas con <a href="https://github.com/anuraghazra/github-readme-stats">GitHub Readme Stats</a> y <a href="https://github.com/DenverCoder1/github-readme-stats">DenverCoder1</a>.
+  Estadísticas generadas con <a href="https://github.com/minkxx/github-stats-extended">GitHub Stats Extended</a> y <a href="https://gitshine.com/">GitShine</a>.
 </p>
