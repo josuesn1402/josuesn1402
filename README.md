@@ -1,21 +1,11 @@
 # 👋 Hola, soy Josué
 
 <div align="center">
-  <a href="https://twitter.com/josuesn1402">
-    <img src="https://skillicons.dev/icons?i=twitter" width="40" alt="Twitter" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.instagram.com/josuesn1402/">
-    <img src="https://skillicons.dev/icons?i=instagram" width="40" alt="Instagram" />
-  </a>
-  &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/josue-sanchez-nima/">
     <img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn" />
   </a>
-
   <br />
   <br />
-
   <p>Desarrollador de Software Full Stack enfocado en crear aplicaciones web, integrar sistemas y trabajar con bases de datos. Puedes conocer algunos de mis proyectos en mis repositorios.</p>
 </div>
 
@@ -57,30 +47,27 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=josuesn1402&theme=dracula&bg_color=282a36&color=dd6387&hide_border=true&line=dd6387&point=70C7E5" width="100%" alt="Actividad de GitHub" />
+  <img
+    src="https://gitshine.com/graph?username=josueSN1402&theme=dracula&bg_color=282a36&color=dd6387&hide_border=true&line=dd6387&point=70C7E5"
+    width="100%"
+    alt="Actividad de GitHub"
+  />
 </p>
 
 ## 💼 Proyectos
 
 <p align="center">
-  <a href="https://github.com/josueSN1402/News-homepage">
-    <img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=josueSN1402&repo=News-homepage&theme=dracula&hide_border=true&icon_color=F8D866&show_icons=false" alt="News Homepage" />
-  </a>
-  <a href="https://github.com/josueSN1402/Course-Intro-React">
-    <img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=josueSN1402&repo=Course-Intro-React&theme=dracula&hide_border=true&icon_color=F8D866&show_icons=false" alt="Course Intro React" />
-  </a>
-  <a href="https://github.com/josueSN1402/Interactive-rating-component">
-    <img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=josueSN1402&repo=Interactive-rating-component&theme=dracula&hide_border=true&icon_color=F8D866&show_icons=false" alt="Interactive Rating Component" />
-  </a>
-  <a href="https://github.com/josueSN1402/Google-Clone">
-    <img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=josueSN1402&repo=Google-Clone&theme=dracula&hide_border=true&icon_color=F8D866&show_icons=false" alt="Google Clone" />
-  </a>
-  <a href="https://github.com/josueSN1402/NFT-preview-card-component">
-    <img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=josueSN1402&repo=NFT-preview-card-component&theme=dracula&hide_border=true&icon_color=F8D866&show_icons=false" alt="NFT Preview Card Component" />
-  </a>
-  <a href="https://github.com/josueSN1402/Notifications-page">
-    <img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=josueSN1402&repo=Notifications-page&theme=dracula&hide_border=true&icon_color=F8D866&show_icons=false" alt="Notifications Page" />
-  </a>
+  <a href="https://github.com/josueSN1402/News-homepage">News Homepage</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/josueSN1402/Course-Intro-React">Course Intro React</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/josueSN1402/Interactive-rating-component">Interactive Rating Component</a>
+  <br />
+  <a href="https://github.com/josueSN1402/Google-Clone">Google Clone</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/josueSN1402/NFT-preview-card-component">NFT Preview Card</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/josueSN1402/Notifications-page">Notifications Page</a>
 </p>
 
 <p align="center">
