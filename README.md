@@ -38,20 +38,11 @@
 ## 📊 Estadísticas de GitHub
 
 <p align="center">
-  <a href="https://github.com/minkxx/github-stats-extended">
-    <img
-      height="180"
-      src="https://github-stats-extended.vercel.app/api?username=josuesn1402&show_icons=true&theme=dracula&hide_border=true&rank_icon=github&include_all_commits=true"
-      alt="Estadísticas de GitHub"
-    />
-  </a>
-  <a href="https://github.com/minkxx/github-stats-extended">
-    <img
-      height="180"
-      src="https://github-stats-extended.vercel.app/api/top-langs/?username=josuesn1402&langs_count=8&layout=compact&theme=dracula&hide_border=true"
-      alt="Lenguajes más utilizados"
-    />
-  </a>
+  <img
+    src="./github-metrics.svg"
+    width="100%"
+    alt="Estadísticas de GitHub, incluyendo repositorios privados"
+  />
 </p>
 
 <p align="center">
